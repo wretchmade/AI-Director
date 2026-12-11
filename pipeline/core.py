@@ -80,6 +80,19 @@ def validate_plan(plan):
 
 
 def handoff(job, plan):
+    mode = plan.get("input", "video")
+    require(mode in ("script", "video"), "unknown input mode")
+    if mode == "script":
+        story = (job / "story.md").read_bytes()
+        brief = read(job / "adaptation.json")
+        require(story.decode("utf-8-sig").strip() and plan["start"] == 0, "script needs story.md and start=0")
+        decisions = brief["decisions"]
+        require(isinstance(decisions, list) and decisions and all(
+            isinstance(row.get(k), str) and row[k].strip() for row in decisions
+            for k in ("preserve", "translation", "acceptance")), "incomplete script decisions")
+        require(bool(brief.get("closing_line")) == (plan["ending"] == "spoken"), "closing_line mismatch")
+        return {"schema_version": 1, "input": "script", "key_beats": [], "adaptation": brief,
+                "input_hashes": {"story_sha256": digest(story), "adaptation_sha256": fingerprint(brief)}}
     with tempfile.TemporaryDirectory() as temp:
         out = Path(temp) / "handoff.json"
         args = [sys.executable, "-X", "utf8", "-B", str(SCRIPTS / "prepare_reference.py"),
@@ -137,7 +150,7 @@ def check(job):
 def report(job):
     plan, data, records = check(job)
     return dict(status="plan_valid", media_checked=False, fps=plan["fps"], frames=sum(plan["frames"]),
-                duration=sum(plan["frames"]) / plan["fps"], shots=len(read(job / "breakdown.json")["shots"]),
+                duration=sum(plan["frames"]) / plan["fps"], shots=(0 if data.get("input") == "script" else len(read(job / "breakdown.json")["shots"])),
                 beats=len(data["key_beats"]), units=len(records), requested_seconds=sum(plan["seconds"]),
                 acting_cues=sum(r["cues"] for r in records), plan_sha256=fingerprint(plan))
 
@@ -145,4 +158,3 @@ def report(job):
 def probe(path):
     return json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_streams",
                                                "-show_format", "-of", "json", str(path)]))
-

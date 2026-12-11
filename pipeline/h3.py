@@ -161,4 +161,3 @@ def poll(job, unit, wait=0):
             break
         time.sleep(15)
     return {"unit": unit, "status": state["status"]}
-

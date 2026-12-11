@@ -148,4 +148,3 @@ def assemble(job, external=False):
     os.replace(target, output / "film.mp4")
     save(output / "delivery.json", stats)
     return stats
-

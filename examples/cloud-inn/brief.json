@@ -1,0 +1,16 @@
+{
+  "product": "一盏镇山河",
+  "premise": "修仙守山门，以灯御雾。青莲灯换下铺，守满三潮换金乌灯和独院，均为广告虚构设定。",
+  "selection": {
+    "fps": 24,
+    "start_frame": 0,
+    "end_frame_exclusive": 1286
+  },
+  "language": "zh-CN",
+  "include_gameplay": false,
+  "creative_constraints": [
+    "保留人与狗的喜剧反差",
+    "保留动作中发令"
+  ],
+  "authorization": null
+}

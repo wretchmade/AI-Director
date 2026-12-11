@@ -74,4 +74,3 @@ if __name__ == "__main__":
                          ensure_ascii=False), file=sys.stderr)
         sys.exit(1)
     print(json.dumps(result, ensure_ascii=False, allow_nan=False))
-
