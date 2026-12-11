@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "selection": {
+    "fps": 24,
+    "start_frame": 0,
+    "end_frame_exclusive": 1286
+  },
+  "overview": "胖男人托住坠落的钢卷救狗。狗说有秘密，却贴耳唱起苦情歌，随后跃撞钢卷。烟中抛出海水淡化器。他以为能凭它入住高级庇护所。前台开门亮出露天上下铺，上铺的火锅汤掉到他身上。得知更好的房间要鲨鱼搅拌机，他气红了脸，跳进红盆划出去喊启动。没拍到更高等级的物品。钢卷与机器之间只靠剪辑暗示，歌曲没唱出藏宝位置。",
+  "characters": [
+    {
+      "id": "uncle",
+      "observable": "圆脸光头，灰背心，红短裤，壮实，喜剧反应靠眉眼和脸色",
+      "performance": "硬撑咬牙、惊喜献宝、受骗错愕、怒到涨红",
+      "function": "观众跟他一起误估奖品价值",
+      "evidence_frames": [
+        0,
+        91,
+        476,
+        670,
+        865,
+        944,
+        1200
+      ]
+    },
+    {
+      "id": "dog",
+      "observable": "赤黄白腹、尖耳卷尾小狗",
+      "performance": "闭眼高歌，起身跃撞",
+      "function": "救援对象抢了全场的时间，最后给回报",
+      "evidence_frames": [
+        0,
+        48,
+        200,
+        393,
+        407
+      ]
+    },
+    {
+      "id": "host",
+      "observable": "长黑发年轻女子，深橄榄绿上衣，名牌，职业笑",
+      "performance": "看物品抿嘴反问，开门介绍，镇定讲门槛",
+      "function": "她越周到，待遇反差越荒谬",
+      "evidence_frames": [
+        699,
+        790,
+        835,
+        1048,
+        1128
+      ]
+    },
+    {
+      "id": "neighbor",
+      "observable": "黑背心、厚刘海壮汉，持筷坐在锅边",
+      "performance": "吹着肉，若无其事反问",
+      "function": "证实楼上真有人，羞辱加码",
+      "evidence_frames": [
+        993,
+        1032
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "id": "song",
+      "observable": "柴犬挤在耳旁仰头唱，男人龇牙冒汗",
+      "candidate_name": "哈基汪／苦情歌反差",
+      "identity_basis": "字幕称呼存在王和汪的转写歧义，犬只外观明确。片名和歌词对应，未核录音版本",
+      "function": "错配的救命节奏",
+      "popularity_status": "仅确认本片出现，未核时下热度",
+      "evidence_frames": [
+        48,
+        91,
+        200,
+        319,
+        476
+      ]
+    },
+    {
+      "id": "prize",
+      "observable": "大卷钢、黑烟和蓝白圆筒机器",
+      "candidate_name": "海水淡化器",
+      "identity_basis": "原字幕及机身淡水字样",
+      "function": "以为稀有，跨场携带，提高期待",
+      "popularity_status": "仅确认本片出现，未核时下热度",
+      "evidence_frames": [
+        393,
+        423,
+        441,
+        476,
+        556,
+        624
+      ]
+    },
+    {
+      "id": "vehicle",
+      "observable": "自行车骑过海面，末尾红塑料盆配木桨",
+      "candidate_name": null,
+      "identity_basis": "两次交通工具均大材小用或小材大用",
+      "function": "来时体面，走时狼狈，首尾速度感",
+      "popularity_status": "仅确认本片出现，未核时下热度",
+      "evidence_frames": [
+        556,
+        610,
+        1214,
+        1256,
+        1285
+      ]
+    },
+    {
+      "id": "room",
+      "observable": "富丽门廊外破塔伸出无遮蔽的两张床",
+      "candidate_name": "海景房",
+      "identity_basis": "门口画面和招牌",
+      "function": "字面兑现豪华承诺",
+      "popularity_status": "仅确认本片出现，未核时下热度",
+      "evidence_frames": [
+        754,
+        790,
+        805,
+        835,
+        865
+      ]
+    },
+    {
+      "id": "soup",
+      "observable": "筷子滴汁切到男子胸前汤渍，再反打上铺火锅",
+      "candidate_name": null,
+      "identity_basis": "画面与台词共同说明上下关系",
+      "function": "让破床的糟糕变成身体遭遇",
+      "popularity_status": "仅确认本片出现，未核时下热度",
+      "evidence_frames": [
+        927,
+        944,
+        979,
+        993
+      ]
+    }
+  ],
+  "key_beats": [
+    {
+      "id": "save",
+      "trigger": "钢卷压向卧犬",
+      "observable": "F0人远狗近，F12抢步，F36已经接住深蹲，狗才起",
+      "viewer_effect": "先救再谢，观众先替他着急",
+      "evidence_frames": [
+        0,
+        12,
+        36,
+        48
+      ]
+    },
+    {
+      "id": "sing",
+      "trigger": "承诺说秘密，男人催促",
+      "observable": "F91切贴耳双脸，犬闭眼唱到F319，F330男人才质问",
+      "viewer_effect": "笑点靠十秒钟的错拍，不靠一句歌词",
+      "evidence_frames": [
+        91,
+        200,
+        319,
+        330
+      ]
+    },
+    {
+      "id": "strike",
+      "trigger": "男主撑不住",
+      "observable": "F393犬跃起，F407卷已在后，F423仰看烟，F441蓝机腾空，F476被抱住",
+      "viewer_effect": "一撞后居然真的得到宝物",
+      "evidence_frames": [
+        374,
+        393,
+        407,
+        423,
+        441,
+        476
+      ]
+    },
+    {
+      "id": "travel",
+      "trigger": "他认定机器能换好房",
+      "observable": "F556携机上水面自行车，F610亮楼，F624机器在前台，F699女人反问",
+      "viewer_effect": "同一奖品撑起跨场期待，前台知道的比他多",
+      "evidence_frames": [
+        556,
+        610,
+        624,
+        670,
+        699
+      ]
+    },
+    {
+      "id": "door",
+      "trigger": "女子领路",
+      "observable": "F754豪华走廊，F790门开，F805破塔和两张外伸床，F835她笑着介绍",
+      "viewer_effect": "看似兑现，实际钻了字眼的空子",
+      "evidence_frames": [
+        754,
+        790,
+        805,
+        835
+      ]
+    },
+    {
+      "id": "drip",
+      "trigger": "他试躺下铺",
+      "observable": "F915躺倒，F927锅上滴汁，F944缩脸，F979仰头，F993持筷者继续吃",
+      "viewer_effect": "先挨到，再揭示是楼上人干的",
+      "evidence_frames": [
+        915,
+        927,
+        944,
+        979,
+        993
+      ]
+    },
+    {
+      "id": "price",
+      "trigger": "他抱怨，室友顶嘴",
+      "observable": "F1048前台仍平静，F1128新物品要求，F1160到1200脸越来越红",
+      "viewer_effect": "把憋屈转成一个能去做的目标",
+      "evidence_frames": [
+        1048,
+        1128,
+        1160,
+        1200
+      ]
+    },
+    {
+      "id": "go",
+      "trigger": "男人发誓去捞",
+      "observable": "F1214起跳，F1236入盆，F1256后拉见海面，F1285仍在划，启动随远景",
+      "viewer_effect": "再狼狈也马上出发，口号落在行动里",
+      "evidence_frames": [
+        1214,
+        1236,
+        1256,
+        1285
+      ]
+    }
+  ]
+}

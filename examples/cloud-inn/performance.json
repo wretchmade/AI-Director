@@ -1,0 +1,241 @@
+{
+  "shots": [
+    {
+      "unit": 1,
+      "window": "0–1.45",
+      "actor": "师叔",
+      "entry": "路过",
+      "exit": "硬撑",
+      "trigger": "铜钟坠向狗",
+      "cue": "knees buckle",
+      "image": "托钟.jpg"
+    },
+    {
+      "unit": 1,
+      "window": "1.45–4",
+      "actor": "柴犬",
+      "entry": "卧地",
+      "exit": "感激",
+      "trigger": "师叔扛住",
+      "cue": "ears prick up",
+      "image": "托钟.jpg"
+    },
+    {
+      "unit": 1,
+      "window": "4–9.20",
+      "actor": "柴犬",
+      "entry": "感激",
+      "exit": "陶醉",
+      "trigger": "开始唱",
+      "cue": "eyes shut",
+      "image": "贴耳.jpg"
+    },
+    {
+      "unit": 1,
+      "window": "4–9.20",
+      "actor": "师叔",
+      "entry": "硬撑",
+      "exit": "焦躁",
+      "trigger": "迟迟不说完",
+      "cue": "jaw quivers",
+      "image": "贴耳.jpg"
+    },
+    {
+      "unit": 1,
+      "window": "9.20–11.15",
+      "actor": "师叔",
+      "entry": "焦躁",
+      "exit": "急怒",
+      "trigger": "钟沿下沉",
+      "cue": "eyes bulge",
+      "image": "贴耳.jpg"
+    },
+    {
+      "unit": 1,
+      "window": "11.15–14",
+      "actor": "柴犬",
+      "entry": "陶醉",
+      "exit": "揭晓",
+      "trigger": "唱出谜底",
+      "cue": "looks up",
+      "image": "贴耳.jpg"
+    },
+    {
+      "unit": 1,
+      "window": "11.15–14",
+      "actor": "师叔",
+      "entry": "急怒",
+      "exit": "惊疑",
+      "trigger": "知道灯在钟里",
+      "cue": "eyes dart upward",
+      "image": "贴耳.jpg"
+    },
+    {
+      "unit": 2,
+      "window": "0–3.45",
+      "actor": "柴犬",
+      "entry": "揭晓",
+      "exit": "得意",
+      "trigger": "拍钟",
+      "cue": "springs upward",
+      "image": "托钟.jpg"
+    },
+    {
+      "unit": 2,
+      "window": "0–3.45",
+      "actor": "师叔",
+      "entry": "惊疑",
+      "exit": "惊讶",
+      "trigger": "铜钟荡开",
+      "cue": "recoils",
+      "image": "托钟.jpg"
+    },
+    {
+      "unit": 2,
+      "window": "3.45–6.25",
+      "actor": "师叔",
+      "entry": "惊讶",
+      "exit": "狂喜",
+      "trigger": "灯在手上亮起",
+      "cue": "breaks into a huge grin",
+      "image": "青莲.jpg"
+    },
+    {
+      "unit": 2,
+      "window": "6.25–8.75",
+      "actor": "师叔",
+      "entry": "狂喜",
+      "exit": "得意",
+      "trigger": "认出青莲灯",
+      "cue": "puffs up",
+      "image": "青莲.jpg"
+    },
+    {
+      "unit": 2,
+      "window": "8.75–12",
+      "actor": "师叔",
+      "entry": "得意",
+      "exit": "得意",
+      "trigger": "飞向仙府",
+      "cue": "leans forward",
+      "image": "乘叶.jpg"
+    },
+    {
+      "unit": 3,
+      "window": "0–2.65",
+      "actor": "师叔",
+      "entry": "得意",
+      "exit": "得意",
+      "trigger": "向管事亮灯",
+      "cue": "chin high",
+      "image": "青莲.jpg"
+    },
+    {
+      "unit": 3,
+      "window": "2.65–5.05",
+      "actor": "管事",
+      "entry": "礼貌",
+      "exit": "轻视",
+      "trigger": "认出最普通的灯",
+      "cue": "one eyebrow lifts",
+      "image": "验灯.jpg"
+    },
+    {
+      "unit": 3,
+      "window": "5.05–9.35",
+      "actor": "管事",
+      "entry": "轻视",
+      "exit": "假客气",
+      "trigger": "开门揭晓待遇",
+      "cue": "polite little smile",
+      "image": "开门.jpg"
+    },
+    {
+      "unit": 3,
+      "window": "9.35–11.75",
+      "actor": "师叔",
+      "entry": "得意",
+      "exit": "惊愕",
+      "trigger": "看到床下的悬崖",
+      "cue": "smile collapses",
+      "image": "淋汤.jpg"
+    },
+    {
+      "unit": 3,
+      "window": "11.75–15",
+      "actor": "师叔",
+      "entry": "惊愕",
+      "exit": "恼怒",
+      "trigger": "汤落下来",
+      "cue": "winces",
+      "image": "淋汤.jpg"
+    },
+    {
+      "unit": 4,
+      "window": "0–2.35",
+      "actor": "上铺",
+      "entry": "随意",
+      "exit": "随意",
+      "trigger": "楼下叫喊",
+      "cue": "nonchalant",
+      "image": "上铺实帧.jpg"
+    },
+    {
+      "unit": 4,
+      "window": "2.35–6.80",
+      "actor": "管事",
+      "entry": "假客气",
+      "exit": "假客气",
+      "trigger": "下铺投诉",
+      "cue": "sweetly dismissive",
+      "image": "管事.jpg"
+    },
+    {
+      "unit": 4,
+      "window": "6.80–9.45",
+      "actor": "师叔",
+      "entry": "恼怒",
+      "exit": "愤怒",
+      "trigger": "只配下铺",
+      "cue": "face flushes scarlet",
+      "image": "怒吼.jpg"
+    },
+    {
+      "unit": 4,
+      "window": "9.45–11.15",
+      "actor": "师叔",
+      "entry": "愤怒",
+      "exit": "决绝",
+      "trigger": "决定去守",
+      "cue": "jumps",
+      "image": "空勺.jpg"
+    },
+    {
+      "unit": 4,
+      "window": "11.15–13",
+      "actor": "师叔",
+      "entry": "决绝",
+      "exit": "决绝",
+      "trigger": "乘勺出发",
+      "cue": "roars",
+      "image": "飞勺.jpg"
+    }
+  ],
+  "exclude": {
+    "1": [
+      "青莲.jpg",
+      "淋汤.jpg"
+    ],
+    "2": [
+      "淋汤.jpg"
+    ],
+    "3": [
+      "怒吼.jpg",
+      "飞勺.jpg"
+    ],
+    "4": [
+      "青莲.jpg",
+      "乘叶.jpg"
+    ]
+  }
+}

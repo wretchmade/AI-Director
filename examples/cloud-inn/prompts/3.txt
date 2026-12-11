@@ -1,0 +1,16 @@
+subject_definitions:
+[reference generation with voice] <Picture 1> proud bald middle-aged stout uncle in sleeveless ivory linen, brick red trousers, dark sash, his single brilliant cyan lotus lamp with brass handle. <Picture 2> stunning young Chinese innkeeper in dark green silk with gold ginkgo hairpin, inspecting that lamp in her opulent palace lobby. <Picture 3> the punchline seen THROUGH the gold doors: two rough exposed straw bunks on a wooden post hanging over clouds. <Picture 4> uncle sitting on the lower bunk under the planks, looking up only AFTER the soup lands. <Picture 5> upper guest's noodles and bowl for the liquid insert. <Audio 1> uncle's rough Mandarin vocal identity only.
+summary:
+15 second live-action xianxia comedy. The customer thinks his amazing lamp buys a private palace. The innkeeper knows better. Her exquisitely polite welcome reveals a ridiculous open-air bunk where soup rains from above.
+retention_analysis:
+Match the clothing, turquoise lotus, faces and hard daylight outside the door. The lamp stays on the lobby counter. Hold the reveal until the door opens. The customer gets the LOWER bunk. A single drop from the noodles above hits his bald head, only THEN does he look up. No graphics, no printed letters.
+detailed_description:
+[0–2.65] Frontal medium at the glittering palace counter. Uncle <Picture 1> plants the bright lotus lamp down with an authoritative thump. Self-satisfied, chin high, he looks to the woman off camera and demands <Audio 1> <d>[Mandarin] 青莲灯！给我开个独院！</d> Let the lamp occupy the lower right.
+[2.65–5.05] Close reverse <Picture 2>, lamp foreground. The innkeeper studies it, one eyebrow lifts, she gives him a tiny pitying smirk then rises, light clear young female voice <d>[Mandarin] 就这一盏？您随我来。</d> She leaves the lamp behind.
+[5.05–9.35] From inside a lavish hallway, follow her outstretched hands pushing massive gilded doors wide apart. As daylight floods in pull wide to <Picture 3>. Through the gold frame see BOTH splintered bunks one above the other out in the open on a crumbling wooden post, no walls, mist blowing between the two beds and a sheer drop to distant mountains. She steps aside, turns toward the customer with a polite little smile, indicating the LOWER bed <d>[Mandarin] 您的穿云套房。</d> Let us see the absurdity.
+[9.35–11.75] Match cut to the man on the lower bed <Picture 4>, head still clean. His smile collapses as he looks DOWN over the exposed edge, recoils and clutches a plank. <Audio 1> <d>[Mandarin] 墙呢？！</d> He sits upright directly under the upper bunk.
+[11.75–15] Macro insert of chopsticks lifting noodles from <Picture 5> above. An orange drop of broth falls from the noodles through a gap in the wood. Cut on the falling drop to his clean shiny bald scalp below. SPLAT! The man in <Picture 4> winces, wipes the spot with a fingertip, stares at the orange stain, then cranes up furiously and shouts at the bunk above <Audio 1> <d>[Mandarin] 谁往下倒汤啊？！</d> End on his eyes looking straight up.
+overall_soundscape:
+Clean Mandarin dialogue, two contrasting voices, counter thump, heavy door creak, sudden howling wind, one slurp above and one tiny resonant plop. No narration or captions.
+non_diegetic_music:
+None.

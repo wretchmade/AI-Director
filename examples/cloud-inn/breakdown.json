@@ -1,0 +1,92 @@
+{
+  "source": {
+    "fps": 24
+  },
+  "shots": [
+    {
+      "id": "shot_001",
+      "start_frame": 0,
+      "end_frame": 90
+    },
+    {
+      "id": "shot_002",
+      "start_frame": 90,
+      "end_frame": 323
+    },
+    {
+      "id": "shot_003",
+      "start_frame": 323,
+      "end_frame": 422
+    },
+    {
+      "id": "shot_004",
+      "start_frame": 422,
+      "end_frame": 454
+    },
+    {
+      "id": "shot_005",
+      "start_frame": 454,
+      "end_frame": 613
+    },
+    {
+      "id": "shot_006",
+      "start_frame": 613,
+      "end_frame": 686
+    },
+    {
+      "id": "shot_007",
+      "start_frame": 686,
+      "end_frame": 748
+    },
+    {
+      "id": "shot_008",
+      "start_frame": 748,
+      "end_frame": 792
+    },
+    {
+      "id": "shot_009",
+      "start_frame": 792,
+      "end_frame": 849
+    },
+    {
+      "id": "shot_010",
+      "start_frame": 849,
+      "end_frame": 918
+    },
+    {
+      "id": "shot_011",
+      "start_frame": 918,
+      "end_frame": 934
+    },
+    {
+      "id": "shot_012",
+      "start_frame": 934,
+      "end_frame": 986
+    },
+    {
+      "id": "shot_013",
+      "start_frame": 986,
+      "end_frame": 1045
+    },
+    {
+      "id": "shot_014",
+      "start_frame": 1045,
+      "end_frame": 1156
+    },
+    {
+      "id": "shot_015",
+      "start_frame": 1156,
+      "end_frame": 1211
+    },
+    {
+      "id": "shot_016",
+      "start_frame": 1211,
+      "end_frame": 1253
+    },
+    {
+      "id": "shot_017",
+      "start_frame": 1253,
+      "end_frame": 1286
+    }
+  ]
+}

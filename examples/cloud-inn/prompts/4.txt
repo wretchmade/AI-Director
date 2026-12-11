@@ -1,0 +1,16 @@
+subject_definitions:
+[reference generation with voices and motion] <Picture 1> stocky young man with black topknot and fringe, black sleeveless robe, eating noodles on upper bunk. <Picture 2> beautiful innkeeper, green silk ginkgo embroidery, gold hairpin. <Picture 3> stout BALD middle aged uncle on LOWER bunk, ivory sleeveless linen vest, red pants and a spot of soup on his head. <Picture 4> same uncle's furious red face. <Picture 5> uncle seated IN a flying giant red Chinese soup spoon, holding its rim. <Picture 6> the empty red porcelain spoon floating at the wooden ledge. <Audio 1> uncle's voice. <Audio 2> innkeeper's voice. Voice timbres only. <Video 1> only the jump and launch movement, red-brown block actor, scarlet spoon.
+summary:
+13 seconds, photoreal live action Chinese xianxia slapstick finale. Insulted from above, a guest is told to defend the gate for three waves to earn a better lamp. He explodes and flies off to prove it in a ridiculous soup spoon.
+retention_analysis:
+Same high wooden bunks above morning cloud sea. Keep the three speakers distinct. Uncle starts on the lower bunk. His sweaty bald head flushes comically red under the insult and remains flushed as he takes off. The final cry is delivered BY THE FLYING MAN with his face clearly visible until he finishes. No end card or game footage.
+detailed_description:
+[0–2.35] Hard reverse to the nonchalant black-haired man on the UPPER bunk <Picture 1>. He slurps one long noodle, glances DOWN past his bowl at the complaining tenant, answers in a casual nasal young man's voice <d>[Mandarin] 嫌漏？你住上铺啊！</d> Goes right back to eating.
+[2.35–6.80] Cut to a tight portrait of the woman <Picture 2> against sky. Looking slightly down at the bald tenant, sweetly dismissive, eyebrows raised, she puts a patronizing emphasis on 只配 and 才 and smiles as if explaining to a child. <Audio 2> <d>[Mandarin] 青莲灯只配下铺。守满三潮，拿金乌灯来，才有独院。</d>
+[6.80–9.45] Extreme push into the bald uncle beneath the planks from <Picture 3>. His eyes widen, face flushes scarlet, brows knit and neck veins stand out like <Picture 4>. He points offscreen toward her and erupts <Audio 1> <d>[Mandarin] 你给我等着！这三潮我守定了！</d> Furious and deadly serious.
+[9.45–11.15] Snap wide at the cliff edge <Picture 6>. Following <Video 1>, he jumps off the boards into the bowl of the giant red spoon. Both feet clear the edge. The spoon dips under his weight as he sits down into it, hands clamping the rim. It rebounds and bursts forward, splitting the clouds. The long curved handle trails behind him.
+[11.15–13] Front tracking shot <Picture 5>. He is already seated and speeding through clouds toward the retreating camera. Cloth whips back, mouth and eyes large and fully visible. He roars the entire launch cry himself immediately <Audio 1> <d>[Mandarin] 一盏镇山河，开阵！</d> Cut wider only AFTER the final syllable, the red spoon racing away above the clouds.
+overall_soundscape:
+Slurp, perfectly clear alternating Mandarin dialogue, ceramic thump, rushing wind low behind the emphatic final shout. No other words. No subtitles or typography.
+non_diegetic_music:
+None.

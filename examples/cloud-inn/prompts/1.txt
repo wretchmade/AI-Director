@@ -1,0 +1,16 @@
+subject_definitions:
+[reference generation] <Picture 1> the near disaster AFTER the catch. Uncle, stout bald middle-aged Chinese monk, broad face, cream sleeveless linen vest, brown belt, brick-red pants. Orange Shiba Inu with red bell collar on his right. Huge hanging bronze temple bell in an open red mountain pavilion. <Picture 2> their sweaty double close-up. <Video 1> opening blocking only, red block is the man, little ochre block the dog, bell above them. Use real expressive live actors.
+summary:
+14-second vertical live-action Chinese fantasy comedy. A man saves a dog by holding up a falling bell. The dog promises to tell him a secret but delivers it in the slowest, most heartbreaking original ballad imaginable while the poor man shakes.
+retention_analysis:
+Morning sun and misty peaks. Begin BEFORE the catch. Preserve realistic canine anatomy and natural fur. The dog speaks and sings with a surprisingly beautiful, clear bright male tenor voice. The man has a very different low rough middle-aged Mandarin voice and only speaks twice. Match mouths to speakers, one at a time. Keep the bell up until the end of the shot.
+detailed_description:
+[0–1.45] Wide low same angle as <Picture 1>. Begin with the dog lying alone on the right directly BELOW a descending huge bronze bell. Cable creaks. Following <Video 1>, the bald man lunges in from left just in time, drives both palms up UNDER the lower lip, catches the weight. His knees buckle hard into a deep squat and dust kicks off his sliding shoes. The rim stalls just above his scalp. A strangled grunt.
+[1.45–4] At <Picture 1> the unharmed dog's ears prick up. It springs to sit on his right and looks into his eyes. Its jaws speak very quickly in a bright male voice <d>[Mandarin] 恩公！我告诉你个秘密！</d> The crouching, shaking man glances down and barks in his low raspy voice <d>[Mandarin] 快说！</d>
+[4–9.20] Smash cut under the rim to the intimate two-face composition <Picture 2>. Only the DOG sings. Its eyes shut in ecstasy, muzzle tipped skyward inches from his ear, jaw opening and closing in time, sustained soaring original sentimental melody, lush vibrato, stretching 哟 and 在 absurdly <d>[Mandarin, singing] 你要的那盏灯哟——它就藏在——</d> The silent man's clenched jaw quivers, veins rise, a sweat drop runs down his cheek. He turns his eyes from curious to desperate without releasing the weight.
+[9.20–11.15] Tight on the man at left in <Picture 2>. The rim sinks another inch. His eyes bulge toward the dog who pauses for breath. He cracks into a frantic hoarse shout <d>[Mandarin] 藏哪儿啊？！</d>
+[11.15–14] Back to the two faces in <Picture 2>. The Shiba alone passionately sings the three last syllables on a rising, drawn-out cadence <d>[Mandarin, singing] 钟——里——头！</d> It opens its eyes and looks up at the bronze. The man's eyes dart upward in disbelief. He is still crouched bearing the bell. Cut before anything falls.
+overall_soundscape:
+Sharp metal groan and foot scrape, shivery breathing, THEN isolated beautiful dog vocals in Mandarin contrasted with the man's gravelly interruptions. Crisp sync. Clean picture without writing or subtitles.
+non_diegetic_music:
+None. The song is performed live by the dog.

@@ -1,0 +1,15 @@
+subject_definitions:
+[reference generation with voice and motion] <Picture 1> stout bald middle-aged Chinese uncle in sleeveless cream linen shirt, red pantaloons, dark sash, holding up a giant suspended bronze bell beside a real orange Shiba with red collar. <Picture 2> same uncle and his reward: a single luminous turquoise lotus lantern with brass hoop, open jade petals, cyan flame and bronze foot. <Picture 3> how he rides a huge green banana leaf toward the cloud palace. <Picture 4> preceding take for identity and starting state. <Audio 1> uncle's voice color only. <Video 1> first action timing only, ochre mass is the dog, russet mass is uncle, bronze bell swings away revealing the cyan lantern.
+summary:
+12 second live action xianxia comedy. The Shiba has just sung the hiding place. It rings the temple bell with its paw and out pops a glorious lantern. Uncle is sure this prize can get him a private courtyard.
+retention_analysis:
+Same actors and sunny morning mountain temple as <Picture 4>. Physical comedy in live photography. The same turquoise lantern is the only reward, emerging after the dog strikes. The dog stays safely on the platform, the man leaves with his lamp. No text.
+detailed_description:
+[0–3.45] Cut wider to <Picture 1>, matching the strain in <Picture 4>. Man left, dog right. Use <Video 1> for the order. The Shiba springs upward, taps a forepaw against the outside of the bell and comes back down. GONG! Only on that contact the huge suspended bell swings up and away to the left, releasing the man. He recoils, tracking a flash of turquoise as ONE glowing lotus lantern shoots up out of the bell's hollow mouth trailing sparks. Whip up with it, then down as it drops safely into his outstretched palms. His knees dip under the weight.
+[3.45–6.25] Smash to a tight view of his face and the glowing lamp <Picture 2>. Staring in disbelief, he turns it a fraction, sees the flame flare in his pupils and breaks into a huge grin. He glances down right to thank the dog, laughing in his own rough voice <Audio 1> <d>[Mandarin] 哈基汪！真有你的！</d>
+[6.25–8.75] Still holding <Picture 2> firmly by its base, he puffs up with pride, eyebrows shoot up as he looks across the valley at the palace. He exclaims <Audio 1> <d>[Mandarin] 青莲灯！这下能住独院了！</d>
+[8.75–12] Match cut on that still glowing lantern. The man astride one broad green flying leaf from <Picture 3> leans forward hugging it, his cloth rippling. Pull behind him as he accelerates across a rolling sea of clouds directly toward the golden palace on a high crag. The gate grows fast. End looking past his shoulder with the lamp visible.
+overall_soundscape:
+One ringing bronze note, magical glass chime, soft landing thump. Clear Chinese male lines, dog silent. Rushing wind after the last line. No narration or subtitles.
+non_diegetic_music:
+None.

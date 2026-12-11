@@ -1,0 +1,131 @@
+{
+  "product": "《一盏镇山河》。本场自拟引导奖励青莲灯和三潮后才得的金乌灯，映射守灯抵雾和升阶。主角另选本场胖师叔。",
+  "closing_line": "一盏镇山河，开阵！",
+  "visual_choices": [
+    {
+      "motif_id": "song",
+      "mode": "identity",
+      "preserve": "原片已提供的赤柴卷尾、闭眼贴耳唱和哈基汪称呼，歌改写",
+      "chosen": "赤柴哈基汪贴耳唱山歌",
+      "payoff": "延迟揭晓，最后撞钟，歌是故事内发声。原图依据 F48、F200、F393。"
+    },
+    {
+      "motif_id": "prize",
+      "mode": "invention",
+      "preserve": "巨物变宝和跨场可辨认",
+      "chosen": "铜钟震出一盏碧火青莲灯",
+      "payoff": "铜钟既能接住又能撞响，歌尾告诉人灯在哪。青莲轮廓和高亮青色进大堂。",
+      "candidates": [
+        "铜钟震出一盏碧火青莲灯",
+        "巨葫芦喷出发光蒲公英",
+        "石磨里滚出小太阳"
+      ]
+    },
+    {
+      "motif_id": "vehicle",
+      "mode": "invention",
+      "preserve": "来去都荒诞，最后落到行动",
+      "chosen": "来时骑芭蕉叶，去时跳进红汤勺",
+      "payoff": "下铺刚被淋汤，气得连汤勺也征用了。",
+      "candidates": [
+        "来时骑芭蕉叶，去时跳进红汤勺",
+        "来时坐玉辇，去时踩锅盖",
+        "来时跨仙鹤，去时骑扫帚"
+      ]
+    },
+    {
+      "motif_id": "room",
+      "mode": "invention",
+      "preserve": "字面兑现，给两个人的垂直关系留出证据",
+      "chosen": "云海断崖外伸的双层破木铺",
+      "payoff": "一开门露出两张床，云穿床而过，真是穿云套房。",
+      "candidates": [
+        "云海断崖外伸的双层破木铺",
+        "巨松树杈上吊的上下两张网",
+        "瀑布后两层鸟窝"
+      ]
+    },
+    {
+      "motif_id": "soup",
+      "mode": "function",
+      "preserve": "液体从上往下，形成二次伤害",
+      "chosen": "上铺红油面汤滴到光头",
+      "payoff": "观众先认出橙色汤滴，再看举筷吃面的室友。"
+    }
+  ],
+  "decisions": [
+    {
+      "source_ids": [
+        "uncle",
+        "dog",
+        "save"
+      ],
+      "preserve": "危险先于对白",
+      "translation": "胖师叔托住铜钟护柴犬，腿弯下去",
+      "acceptance": "狗还没站起他就托住了吗？"
+    },
+    {
+      "source_ids": [
+        "sing",
+        "song"
+      ],
+      "preserve": "狗忘我唱，人快撑不住",
+      "translation": "唱到藏在时故意转腔，留叔叔催一次才落钟里头",
+      "acceptance": "一张画面能同时看到他发抖和狗陶醉吗？"
+    },
+    {
+      "source_ids": [
+        "strike",
+        "prize"
+      ],
+      "preserve": "把宝物交代给观众",
+      "translation": "狗一撞，铜钟震出青莲灯，接住再笑",
+      "acceptance": "撞响、灯飞、他接住是否依次成立？"
+    },
+    {
+      "source_ids": [
+        "travel",
+        "vehicle"
+      ],
+      "preserve": "只凭一件奖品就自认为翻身",
+      "translation": "抱青莲灯乘叶直奔金殿，在柜台亮灯",
+      "acceptance": "灯有无跨场变样？"
+    },
+    {
+      "source_ids": [
+        "door",
+        "host",
+        "room"
+      ],
+      "preserve": "让她的礼貌本身有杀伤力",
+      "translation": "管事看灯轻笑，开金门介绍外伸的上下铺",
+      "acceptance": "穿云套房的荒谬能一眼看出来吗？"
+    },
+    {
+      "source_ids": [
+        "drip",
+        "neighbor",
+        "soup"
+      ],
+      "preserve": "上铺的生活变成下铺的麻烦",
+      "translation": "红汤落光头，仰头才揭上铺淡定嗦面",
+      "acceptance": "上下方和先后关系能否读出？"
+    },
+    {
+      "source_ids": [
+        "price"
+      ],
+      "preserve": "把气愤推到顶点，明确新目标",
+      "translation": "管事说守满三潮取金乌灯才有独院，他从憋气到涨红",
+      "acceptance": "前后两盏灯的价值差别清楚吗？"
+    },
+    {
+      "source_ids": [
+        "go"
+      ],
+      "preserve": "一边出发一边亲口喊",
+      "translation": "冲管事叫她等着，纵身进大红勺，贴云疾飞时喊一盏镇山河，开阵！随后拉远",
+      "acceptance": "他有起跳、有坐进、有飞出、有本人发令吗？"
+    }
+  ]
+}

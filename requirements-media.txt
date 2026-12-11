@@ -1,0 +1,4 @@
+# Optional, only for the illustrative 3D blocking script.
+numpy>=1.24,<3
+Pillow>=9
+# Optional ASR is installed separately. See docs/USAGE.md.

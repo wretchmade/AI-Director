@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "product": "一盏镇山河",
+  "title": "穿云套房",
+  "fps": 24,
+  "start": 0,
+  "end": 1286,
+  "model": "minimax-video-h3",
+  "resolution": "768P",
+  "ratio": "9:16",
+  "seconds": [
+    14,
+    12,
+    15,
+    13
+  ],
+  "frames": [
+    332,
+    285,
+    358,
+    311
+  ],
+  "max_seconds": 54,
+  "max_units": 4,
+  "rerolls": 0,
+  "ending": "spoken",
+  "dependencies": [
+    [],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧广告创意复刻"
+  short_description: "从已选片段或剧本出发，采用 waoowaoo 原生创作流程推进制作"
+  default_prompt: "用 $ad-drama-remake 沿用选定素材与产品要求，按 waoowaoo 原方法推进当前阶段，记录实际问题。"
